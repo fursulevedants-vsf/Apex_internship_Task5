@@ -1,0 +1,6 @@
+<Files "config.php">
+    Require all denied
+</Files>
+
+# Prevent directory listing globally
+Options -Indexes
